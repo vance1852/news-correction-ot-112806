@@ -1,0 +1,4 @@
+move section A.s to B after lead
+replace words A.s/t2..t3 with approved
+undo edit e1
+publish on web, ticker

@@ -1,0 +1,63 @@
+{
+  "base": {
+    "A": [
+      "s",
+      "old"
+    ],
+    "B": [
+      "lead"
+    ]
+  },
+  "edits": [
+    {
+      "id": "e1",
+      "op": "move",
+      "scope": "A/s",
+      "to": "B/lead"
+    },
+    {
+      "id": "e2",
+      "op": "replace",
+      "scope": "A/s",
+      "tokens": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "e3",
+      "op": "insert",
+      "scope": "B/lead"
+    }
+  ],
+  "targets": {
+    "web": "patch",
+    "ticker": "whole"
+  },
+  "issued": [
+    [
+      "J2",
+      "A/s",
+      1,
+      "ticker"
+    ],
+    [
+      "J3",
+      "B/lead",
+      1,
+      "web"
+    ]
+  ],
+  "acks": [
+    [
+      "J2",
+      2,
+      "unknown"
+    ],
+    [
+      "J3",
+      2,
+      "confirmed"
+    ]
+  ]
+}
