@@ -13,7 +13,9 @@
       "id": "e1",
       "op": "move",
       "scope": "A/s",
-      "to": "B/lead"
+      "to": "B/lead",
+      "base": 1,
+      "editor": "reporter"
     },
     {
       "id": "e2",
@@ -22,12 +24,22 @@
       "tokens": [
         2,
         3
+      ],
+      "base": 1,
+      "editor": "reviewer",
+      "replacement": [
+        "已证实"
       ]
     },
     {
       "id": "e3",
       "op": "insert",
-      "scope": "B/lead"
+      "scope": "B/lead",
+      "base": 1,
+      "editor": "producer",
+      "insertion": [
+        "随后"
+      ]
     }
   ],
   "targets": {
@@ -59,5 +71,40 @@
       2,
       "confirmed"
     ]
+  ],
+  "initialText": {
+    "A/s": [
+      "现场",
+      "暂时",
+      "没有",
+      "封闭"
+    ],
+    "A/old": [
+      "继续核查"
+    ],
+    "B/lead": [
+      "编辑部",
+      "确认"
+    ]
+  },
+  "actualQuotes": [
+    {
+      "id": "J2",
+      "scope": "A/s",
+      "tokens": [
+        2,
+        3
+      ],
+      "text": "暂时没有"
+    },
+    {
+      "id": "J3",
+      "scope": "B/lead",
+      "tokens": [
+        1,
+        2
+      ],
+      "text": "编辑部确认"
+    }
   ]
 }
